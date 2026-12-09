@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+
+# Local configuration and credentials
+.env
+
+# Data and generated outputs
+/data/
+outputs/
+results/
+*.imzML
+*.imzml
+*.ibd
+*.d/
+*.h5
+*.hdf5
+*.h5ad
+*.npy
+*.npz
+*.ckpt
+
+# R
+.Rhistory
+.RData
+Rplots.pdf
+
+# OS
+.DS_Store
+Thumbs.db

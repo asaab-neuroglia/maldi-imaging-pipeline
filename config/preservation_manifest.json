@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "note": "Pins of the metabolite lists. A feature matrix is accepted only if the list it was built from matches its pin here.",
+  "entries": [
+    {
+      "path": "config/metabolite_list_pipeline.xlsx",
+      "bytes": 25996,
+      "sha256": "7a273f5048251e9c301e709ea302c86537f1eafd7f34275b78b22c3d8f7418ce"
+    },
+    {
+      "path": "config/metabolite_list_lcms_brain.xlsx",
+      "bytes": 495984,
+      "sha256": "15a5aa1cdab091cdda4b6db00247aa349e5aec9b1e6e4f892d75c65ae40211a6"
+    }
+  ]
+}

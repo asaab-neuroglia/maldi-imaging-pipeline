@@ -1,0 +1,25 @@
+# Additional packages for ml/ and for the GPU code path of shared/lib/spatial.
+# Install requirements.txt first. No version is pinned here: none of these packages was installed in the
+# environment from which requirements.txt was written, so no tested version is known.
+
+# ml/corpus (encoders) and ml/celltransformer
+torch
+
+# ml/celltransformer
+lightning
+hydra-core
+omegaconf
+scvi-tools
+jaxtyping
+# ml/celltransformer also needs the CellTransformer package, which is not on PyPI:
+#   pip install git+https://github.com/abbasilab/celltransformer
+
+# Not needed: shared/lib/spatial/gpu_analysis.py imports the hdbscan package only when scikit-learn has no
+# sklearn.cluster.HDBSCAN, and requirements.txt asks for scikit-learn >= 1.4, which has it.
+#   hdbscan
+
+# GPU path of shared/lib/spatial (gpu_analysis.py, gpu_extraction.py, build_feature_matrix.py): CuPy and RAPIDS cuML.
+# Both are imported inside try blocks, and the code runs on the CPU without them. Their package names depend on the
+# CUDA version, so they are not listed as installable lines; follow the CuPy and RAPIDS installation instructions.
+#   cupy
+#   cuml

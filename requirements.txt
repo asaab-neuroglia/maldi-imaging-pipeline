@@ -1,0 +1,27 @@
+numpy==2.4.1
+opencv-python==4.13.0.90
+Pillow==12.1.0
+scipy==1.17.0
+scikit-image==0.26.0
+scikit-learn>=1.4.0
+pandas==2.3.3
+matplotlib==3.10.8
+pyimzML==1.5.5
+PyYAML==6.0.3
+requests==2.32.5
+openpyxl==3.1.5
+tifffile==2026.1.14
+aicspylibczi==4.0.1
+h5py>=3.10.0
+anndata>=0.10.0
+scanpy>=1.10.0
+leidenalg>=0.10.0
+python-igraph>=0.11.0
+statsmodels>=0.14.0
+seaborn>=0.13.0
+umap-learn>=0.5.0
+tqdm>=4.60.0
+pytest>=8.0.0
+jsonschema==4.25.0
+pyarrow==25.0.1
+pyTDFSDK @ git+https://github.com/gtluu/pyTDFSDK.git@b2a77afe380392ce372cc5a40d6a23dbadde6339

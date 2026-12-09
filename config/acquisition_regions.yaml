@@ -1,0 +1,16 @@
+# SYNTHETIC EXAMPLE. No real acquisition is described here; paths, pixel counts and windows are invented.
+# It shows the schema that shared/scripts/onboarding/slide.py reads from config/acquisition_regions.yaml.
+acquisitions:
+  run_1:
+    d_path: data/raw/example_slide/run_1.d      # Bruker .d directory of the acquisition
+    mz_range: [70, 600]                         # MzAcqRangeLower / MzAcqRangeUpper of the .tsf
+    regions:                                    # one entry per RegionNumber of the .d
+      - {region_number: 0, name: A, n_pixels: 1000}
+  run_2:
+    d_path: data/raw/example_slide/run_2.d
+    mz_range: [70, 600]
+    regions:
+      - {region_number: 0, name: B, n_pixels: 1000}
+      - {region_number: 1, name: Matrix, n_pixels: 200}
+      - {region_number: 2, name: D, n_pixels: 1000}
+      - {region_number: 3, name: C, n_pixels: 1000}

@@ -1,0 +1,21 @@
+# SYNTHETIC EXAMPLE. No real slide, acquisition or measurement is described here.
+# It shows the schema that shared/scripts/onboarding/slide.py reads from config/slides.yaml.
+# Replace every value with those of your own slides; acquisition_regions.yaml holds the matching runs.
+schema_version: 1
+
+# Acquisition key -> dataset key of the extraction configuration (config/extraction_config.yaml).
+feature_datasets:
+  run_1: dataset_a1
+  run_2: dataset_a2
+
+slides:
+  SLIDE_A:                           # one analysis unit: every acquisition of one glass slide
+    acquisitions: [run_1, run_2]     # keys of config/acquisition_regions.yaml
+    results_dir: outputs/qc/SLIDE_A  # relative to the repository root
+    section_order: [A, B, C, D, Matrix]
+    blank_borrow:                    # optional: run_1 has no bare-matrix region and uses that of run_2
+      run_1: run_2
+    # Optional fields, not used in this example:
+    #   regions:          {<acquisition>: [RegionNumbers used by this slide]}
+    #   blank_region:     {<acquisition>: RegionNumber read as "Matrix"}
+    #   feature_datasets: {<acquisition>: dataset key}   (per-slide entry, overrides the map above)
